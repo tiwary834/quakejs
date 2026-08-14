@@ -1,0 +1,26 @@
+nohup: ignoring input
+[32minfo[39m:    loading config file from ./web.json..
+(node:10720) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:events:486
+      throw er; // Unhandled 'error' eveC:\Users\Dell\OneDrive\Desktop\backend develpent\quakejs\node_modules\fresh\index.js:29
+  var lastModified = res['last-modified'];
+                        ^
+
+TypeError: Cannot read properties of undefined (reading 'last-modified')
+    at fresh (C:\Users\Dell\OneDrive\Desktop\backend develpent\quakejs\node_modules\fresh\index.js:29:25)
+    at SendStream.isFresh (C:\Users\Dell\OneDrive\Desktop\backend develpent\quakejs\node_modules\connect\node_modules\send\lib\send.js:260:10)
+    at SendStream.send (C:\Users\Dell\OneDrive\Desktop\backend develpent\quakejs\node_modules\connect\node_modules\send\lib\send.js:353:13)
+    at C:\Users\Dell\OneDrive\Desktop\backend develpent\quakejs\node_modules\connect\node_modules\send\lib\send.js:323:10
+    at FSReqCallback.oncomplete (node:fs:196:5)
+
+Node.js v24.11.0
+   at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 8080
+}
+
+Node.js v24.11.0

@@ -1,0 +1,7 @@
+{
+  "name": "quakejs-files",
+  "version": "0.0.1-local",
+  "main": "index.js",
+  "description": "Local stub of quakejs-files at project root",
+  "license": "MIT"
+}
